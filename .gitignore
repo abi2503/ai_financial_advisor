@@ -1,6 +1,7 @@
 # Terraform state (contains secrets)
 *.tfstate
 *.tfstate.backup
+*.tfstate.*.backup
 .terraform/
 terraform.tfvars
 
@@ -12,6 +13,9 @@ __pycache__/
 scripts/tests/ragas_report.json
 scripts/tests/trading_eval_report.json
 .env
+
+# Standalone sibling repo (own git history)
+Runway_Intel/
 
 # Node
 node_modules/
@@ -26,3 +30,55 @@ backend/agents/trading/*.zip
 backend/agents/*.zip
 *.zip
 *.zip.bak
+backend/researcher/session-manager-plugin.pkg
+
+# OS / editor
+.DS_Store
+*.code-workspace
+
+# Personal resumes, PDFs, interview prep — keep local, not in git
+*.pdf
+*.docx
+.cursor/rules/baanyan-jd-enrichment.mdc
+DM_apply.md
+Ophelia.md
+Baanyan_Interview_Prep.md
+AI_Data_Engineer_Princeton_NYC.md
+AI_Engineer_Databricks.md
+AI_Engineer_Screening.md
+AI_Prompt_eng.md
+Amdocs.md
+Azure_OCR.md
+FDE_Interview_Questionnaire.md
+GenAI_Data_Engineer_Interview_Prep.md
+GenAI_Data_Engineer_Interview_Prep_AWS_source.md
+Infosys.md
+JD_Top20_Technical.md
+JPC.md
+Mphasis.md
+NYC_AI_Engineer.md
+PolicyPilot_Enterprise_RAG_Report.md
+PySpark_Interview_Guide.md
+PyTorch_Interview_Guide.md
+Runway.md
+Stats_ML_Interview_Guide.md
+TCS.md
+TCS_NYC.md
+TCS_cold_code.py
+Vanguard.md
+Versant_prep.md
+capgemini_genai.md
+interview_playground.md
+metaml_master.md
+Trading_Floor_metaml_integration.md
+Abhishek_Suresh_AI_Engineer_Databricks.md
+Abhishek_Suresh_AI_Engineer_Resume.md
+Abhishek_Suresh_TCS_AIML_Engineer_Resume.md
+scripts/bible_print.css
+scripts/build_ai_engineer_resume.py
+scripts/build_tcs_aiml_resume.py
+scripts/interview_playground.py
+Databricks/
+azure_ocr_lab/
+tcs_ny_lab/
+vanguard_lab/
